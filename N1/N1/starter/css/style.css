@@ -67,7 +67,6 @@ h1 {
 
 .photo-list li {
   flex: 1;
-  min-width: 0;
 }
 
 .photo-list img {
